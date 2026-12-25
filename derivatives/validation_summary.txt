@@ -1,0 +1,12 @@
+--- Validation Summary ---
+Total issues: 556
+By severity:
+  ERROR: 223
+  WARNING: 110
+  INFO: 223
+By validator:
+  nwbinspector: 333
+  dandi: 223
+By standard:
+  N/A: 333
+  DANDI-LAYOUT: 223
